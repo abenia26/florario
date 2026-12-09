@@ -495,8 +495,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nochebuena-en@calendariodeflores.com
 DTSTAMP:20261117T000000Z
-DTSTART;VALUE=DATE:20261208
-DTEND;VALUE=DATE:20261209
+DTSTART;VALUE=DATE:20271208
+DTEND;VALUE=DATE:20271209
 RRULE:FREQ=YEARLY
 SUMMARY:🌷 National Poinsettia Day (Mexico): Poinsettia (cuetlaxóchitl)
 DESCRIPTION:The Christmas flower is Mexican: in Nahuatl it is called cuetla
